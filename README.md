@@ -1,6 +1,6 @@
 # JMeter Authentication Load Test
 
-## 📋 Overview
+## Overview
 Proyek ini adalah skrip load testing menggunakan **Apache JMeter** untuk menguji performa sistem autentikasi (Auth) dengan fitur:
 - Login/Logout
 - Register
@@ -11,11 +11,11 @@ Proyek ini adalah skrip load testing menggunakan **Apache JMeter** untuk menguji
 
 **JMeter Version**: 5.6.
 
-## 🔧 Prerequisites
+## Prerequisites
 1. **Apache JMeter** ≥5.6 (download: [https://jmeter.apache.org/download_jmeter.cgi](https://jmeter.apache.org/download_jmeter.cgi))
 2. **Java 8+** (bundled with JMeter)
 
-## 🚀 Setup & Run
+## Setup & Run
 1. **Buka JMeter** dan load `CobaAuthTest.jmx` untuk edit/view.
 2. **Non-GUI Mode (Recommended untuk load test)**:
    ```bash
@@ -32,7 +32,7 @@ Proyek ini adalah skrip load testing menggunakan **Apache JMeter** untuk menguji
    - Adjust threads/ramp-up di Thread Groups
    - Start test → View real-time di listeners
 
-## ⚙️ Test Configuration
+## Test Configuration
 | Thread Group | Users | Ramp-up | Iterations |
 |--------------|-------|---------|------------|
 | Users 50     | 50    | 1s      | 1          |
@@ -44,7 +44,7 @@ Proyek ini adalah skrip load testing menggunakan **Apache JMeter** untuk menguji
 
 **Listeners**: View Results Tree, Summary Report, Aggregate Graph, Graph Results, View Results Table.
 
-## �📊 Test Results Summary
+## Test Results Summary
 Dari run terakhir (`CobaAuthTest.jtl`):
 - **Total Samples**: 81,858
 - **Error Rate**: 79.76%
@@ -56,7 +56,7 @@ Dari run terakhir (`CobaAuthTest.jtl`):
 
 **View Full Report**: Buka `reports/index.html` di browser
 
-### 📈 Key Metrics Table
+### Key Metrics Table
 
 | Endpoint          | Samples | Errors | Avg Time (ms) | Throughput (req/s) |
 |-------------------|---------|--------|---------------|--------------------|
